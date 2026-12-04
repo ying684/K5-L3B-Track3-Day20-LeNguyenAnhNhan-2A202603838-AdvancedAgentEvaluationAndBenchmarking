@@ -1,6 +1,6 @@
 # Frozen baseline contract — Milestone C-M1. Do NOT edit by hand after the freeze.
-team_name: LeNguyenAnhNhan-2A202603838
-frozen_at: '2026-12-04T19:41:32+07:00'
+team_name: 2A202603838
+frozen_at: '2026-12-04T20:10:10+07:00'
 benchmark:
   name: tau2-bench-retail
   version: 0.3.1
@@ -38,7 +38,7 @@ benchmark:
     - traj_046
     - traj_056
 harness:
-  git_commit_sha: dac13471cfe454d557cb8d5bfa3a099a8577dc4c
+  git_commit_sha: c0c3b224bae8dd612be78610a01f4473c99fbbd3
   sha_source: git
   dirty: false
   release: lab20-harness-c-m1
